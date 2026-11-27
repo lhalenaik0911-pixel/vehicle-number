@@ -11,7 +11,8 @@ else:
     fee = 0
     print("Invalid vehicle type")
 
-if fee > 0print("Vehicle numbe:",number)
+if fee > 0
+    print("Vehicle numbe:",number)
     print("Vehicle type:",vehicle)
     print("Parking Duration:",hours,"hours")
     print("Total Parking Fee:Rs.",fee)
